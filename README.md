@@ -177,6 +177,7 @@ Or if `wdd` is already installed globally (`uv tool install win-dev-doctor`):
 | `python-launcher` | toolchain | Lists Python versions registered with `py.exe` and warns when the Microsoft Store `python.exe` alias shadows a real install on `PATH` |
 | `cmake-ninja` | toolchain | Versions of CMake and Ninja on `PATH`; informational if both are missing |
 | `node-managers` | toolchain | Detects `nvm-windows`, `fnm`, and `volta` and warns when multiple conflict on `PATH` |
+| `js-globals` | toolchain | Checks Windows `PATH` for the global executable folders reported by npm, pnpm, and Yarn Classic |
 | `git` | toolchain | Global identity, `core.longpaths`, `core.autocrlf` |
 | `git-cred` | toolchain | Checks global `credential.helper` and warns if unset or using plain-text `store` |
 | `git-defaults` | toolchain | Reports global `init.defaultBranch` and `pull.rebase` settings |
